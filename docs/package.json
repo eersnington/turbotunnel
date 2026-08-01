@@ -10,7 +10,7 @@
     "validate": "blume validate --strict"
   },
   "dependencies": {
-    "blume": "1.0.4",
+    "blume": "1.2.0",
     "gsap": "^3.15.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
