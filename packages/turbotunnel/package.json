@@ -39,7 +39,7 @@
   "dependencies": {
     "@effect/platform-node": "4.0.0-beta.92",
     "effect": "4.0.0-beta.92",
-    "nanoid": "^5.1.6",
+    "nanoid": "^6.0.0",
     "picocolors": "^1.1.1",
     "qrcode-generator": "^2.0.4",
     "ws": "^8.18.3"
